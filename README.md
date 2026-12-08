@@ -1,8 +1,7 @@
-# CPPE - C Privacy Protection Encryption
+## Falanks
+CPPE - C Privacy Protection Encryption
 
 ## How it works
-
-Currently, the CLI copies a file in fixed-size chunks. Authenticated encryption and decryption are planned for a later step.
 
 ## Usage
 
