@@ -1,6 +1,6 @@
 Project name : [---- phalanx ----]
  ### over view
-name : CPPE - ( C Privacy Protection Encryption) 
+name : PPEC- ( Privacy Protection Encryption C) 
 ![ Image shot ](Images/falanks.jpeg)
 
 - How it works
