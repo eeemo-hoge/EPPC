@@ -1,17 +1,16 @@
-Die Motivation für dieses Projekt war, dass ich Full-Stack-Speicher lernen und gleichzeitig meine erste Sicherheitssoftware entwickeln wollte.
+My motivation for this project was to learn full-stack programming while also trying my hand at creating my first security software.
 
-Natürlich bin ich auf der Seite der Guten, das möchte ich auch bleiben, und mir ist klar, dass es nichts löst, selbst wenn ich die Menschen mit den schlimmen Erinnerungen, die sich immer in einem Winkel meines Kopfes eingenistet haben, vernichten würde.
+Of course, I’m a white hat—and I want to remain one—and I know that even if I were to slaughter those with bad memories who always lurk in the back of my mind, it wouldn’t solve anything.
 
-Aber – mir ist gerade ein Gedanke gekommen: Wie sehr wurde ich gehasst, und wie sehr habe ich mich unvorbereitet in diese Situation gestürzt, sodass es zu einem solchen Ergebnis kam? Ich möchte nicht darüber nachdenken.
+But—it just occurred to me. How much was I hated? And how did I end up in this situation after jumping into it completely unprepared? I don’t want to think about it.
 
-Ich finde, die Grundidee hinter dieser Software ist, dass alle die gleichen Chancen haben sollten, aber es gibt etwas, das ich einfach nicht verzeihen kann. Das ist – selbst wenn es mich das Leben kosten sollte – 
+My philosophy behind this software is that opportunities should be distributed equally, but there’s one thing I simply cannot forgive. That is—even if it means going down together—
 
-Natürlich verstehe ich das. Ach, meine erbärmliche Kindheit, Stress, Ernährungsfragen und dass ich mir das Geld für dieses Buch nicht auftreiben konnte, bluhbluh.
+Of course, I understand. Ah, my pitiful childhood, stress, nutrition, and not being able to afford that book… bluhbluh.
 
-Mir ist klar geworden, dass ich von Geburt an ASD habe und autistisch bin.
+I realized I was born with ASD and am antisocial.
 
-Na ja, egal.
-Das hat mich dazu gebracht, diese Software zu entwickeln.
-Ich garantiere den Datenschutz, und es interessiert mich nicht, was die anderen denken.
+Well, whatever.
+This is what made me create this software.
+I guarantee privacy, and I have no interest in what you’re thinking.
 
-Übersetzt mit DeepL.com (kostenlose Version)
