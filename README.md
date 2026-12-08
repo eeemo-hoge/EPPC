@@ -1,6 +1,6 @@
-# cppe
+# CPPE - C Privacy Protection Encryption
 
-C言語とポインタを学ぶための、ファイル暗号化CLIの学習プロジェクトです。
+Linux向けのC言語ファイル暗号化CLIを目指す学習プロジェクトです。ポインタと安全なファイル操作を学びながら開発します。
 
 ## 現在の機能
 
@@ -30,3 +30,19 @@ make test
 ## 次のステップ
 
 コピー処理と暗号処理を分離したうえで、libsodiumのストリーミング暗号APIを使って、認証付きファイル暗号化・復号を追加します。
+
+## How it works
+
+Currently, the CLI copies a file in fixed-size chunks. Authenticated encryption and decryption are planned for a later step.
+
+## Usage
+
+Build with `make`, then run `./cppe copy INPUT OUTPUT`.
+
+## Images
+
+No screenshots yet.
+
+## License
+
+MIT
