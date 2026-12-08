@@ -3,15 +3,15 @@ Project name : [---- phalanx ----]
 name : CPPE - ( C Privacy Protection Encryption) 
 ![ Image shot ](Images/falanks.jpeg)
 
-#### How it works
+- How it works
 
-#### Usage
+- Usage
 
 Build with `make`, then run `./cppe copy INPUT OUTPUT`.
 
-#### Images
+- Images
 
 No screenshots yet.
 
-#### License
+- License
 License is ![ License ]( etc/LICENSE )
