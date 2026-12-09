@@ -1,4 +1,7 @@
+
+### 1
 Project name : [---- phalanx ----]
+### 2
 [-- over view --]
 This program is encryption software that uses character shifting based on classic C language arrays and pointers.
 
@@ -16,8 +19,13 @@ name : PPEC- ( Privacy Protection Encryption C)
 ### How it works
 In theory, it uses nested arrays for encryption, but it doesn't work in version 1.0.
 ### Usage
+
+clone this repo
+
 cd src/
+
 gcc main.c
+
 ./a.out
 
 ### Images
