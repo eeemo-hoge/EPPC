@@ -10,6 +10,11 @@ At this turning point in history, I hoped this would serve as an opportunity to 
 name : PPEC- ( Privacy Protection Encryption C) 
 ![ Image shot ](Images/falanks.jpeg)
 
+### Features 
+- able to handle 1TB file.
+- 
+
+
 ### How it works
 
 ### Usage
