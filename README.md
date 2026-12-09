@@ -11,19 +11,16 @@ name : PPEC- ( Privacy Protection Encryption C)
 ![ Image shot ](Images/falanks.jpeg)
 
 ### Features 
-- able to handle 1TB file.
-- 
-
+- able to handle 100GiB file.
 
 ### How it works
-
+In theory, it uses nested arrays for encryption, but it doesn't work in version 1.0.
 ### Usage
-
-
+cd src/
+gcc main.c
+./a.out
 
 ### Images
-
-No screenshots yet.
 
 ### License
 License is ![ License ]( etc/LICENSE )
