@@ -7,7 +7,7 @@ name : PPEC- ( Privacy Protection Encryption C)
 
 ### Usage
 
-Build with `make`, then run `./cppe copy INPUT OUTPUT`.
+
 
 ### Images
 
